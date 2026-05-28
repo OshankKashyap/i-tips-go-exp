@@ -15,3 +15,12 @@ func ScreenRoutes(rg *gin.RouterGroup) {
 	screen.POST("/create", controllers.CreateScreen)
 	screen.DELETE("/:id", controllers.DeleteScreen)
 }
+
+func ModuleRoutes(rg *gin.RouterGroup) {
+	module := rg.Group("/module")
+
+	module.GET("/all", controllers.GetAllModules)
+	module.GET("/:id", controllers.GetModuleByID)
+	module.POST("/create", controllers.CreateModule)
+	module.DELETE("/:id", controllers.DeleteModule)
+}
