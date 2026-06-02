@@ -24,3 +24,12 @@ func ModuleRoutes(rg *gin.RouterGroup) {
 	module.POST("/create", controllers.CreateModule)
 	module.DELETE("/:id", controllers.DeleteModule)
 }
+
+func RelationsRoutes(rg *gin.RouterGroup) {
+	relations := rg.Group("/relations")
+
+	// relations.GET("/all", controllers.GetAllRelations)
+	// relations.GET("/:id", controllers.GetRelationByID)
+	relations.POST("/create", controllers.CreateRelation)
+	// relations.DELETE("/:id", controllers.DeleteRelation)
+}

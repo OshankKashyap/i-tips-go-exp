@@ -12,6 +12,7 @@ func main() {
 	v1 := router.Group("/api/v1")
 	routes.ScreenRoutes(v1)
 	routes.ModuleRoutes(v1)
+	routes.RelationsRoutes(v1)
 
 	router.Run(":8080")
 }
